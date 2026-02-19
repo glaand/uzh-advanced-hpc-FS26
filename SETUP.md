@@ -95,7 +95,7 @@ If successful, you should be logged in or receive a successful authentication me
 
 1. Create a new GitHub repository under your account (You can fork this repository if you want).
 2. Set Visibility to Private.
-3. Add the teaching team as collaborators to your repository (usernames will be shared on Teams Chat).
+3. Add the teaching team as collaborators to your repository (jdpotter, Mark-Eb, glaand).
 
 ---
 
