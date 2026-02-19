@@ -104,7 +104,7 @@ If successful, you should be logged in or receive a successful authentication me
 We recommend you follow the structure used in this repo:
 
 - Create one folder per exercise sheet (e.g., `exercise_sheet_01/`, `exercise_sheet_02/`, ...).
-- At the start of each new exercise sheet, copy last exercise sheet's code into the new exercise sheet folder, then continue working from there.
+- At the start of each new exercise sheet, copy last exercise sheet's code into the new exercise sheet folder (if required), then continue working from there.
 
 Example structure:
 
@@ -134,7 +134,7 @@ Example structure:
 
 1. Commit and push your work every week.
 2. Deadline: Fridays at 12:59 PM (one minute before class begins).
-3. Each submission involves submitting one or multiple commits before 12:59 PM to Github and submitting a .TXT file containing a link to your repository on Teams. Please do not submit your code directly on Teams.
+3. Each submission involves submitting one or multiple commits before 12:59 PM to Github and submitting a .TXT file containing a link to your repository on Teams. **Please do not submit your code directly on Teams.**
 
 ---
 
